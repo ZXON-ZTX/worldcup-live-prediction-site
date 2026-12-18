@@ -1,15 +1,21 @@
 {
-  "generatedAt": "2026-12-18T15:44:38.233695+00:00",
+  "generatedAt": "2026-12-18T20:29:53.241564+00:00",
   "mode": "automated",
   "note": "soccer_fifa_world_cup_winner: HTTP Error 422: Unprocessable Entity",
   "sources": [
+    "ESPN scoreboard 20260611",
     "ESPN scoreboard 20260612",
+    "ESPN scoreboard 20260613",
+    "ESPN scoreboard 20260614",
     "ESPN scoreboard 20260615",
     "ESPN scoreboard 20260616",
     "ESPN scoreboard 20260617",
     "ESPN scoreboard 20260618",
+    "ESPN scoreboard 20260619",
     "ESPN scoreboard 20260620",
+    "ESPN scoreboard 20260621",
     "ESPN scoreboard 20260622",
+    "ESPN scoreboard 20260623",
     "ESPN scoreboard 20260624",
     "ESPN scoreboard 20260625",
     "ESPN scoreboard 20260626",
@@ -17,6 +23,20 @@
     "ESPN scoreboard 20260628"
   ],
   "matches": {
+    "A1": {
+      "status": "finished",
+      "minute": 90,
+      "home": 2,
+      "away": 0,
+      "source": "ESPN scoreboard"
+    },
+    "A2": {
+      "status": "finished",
+      "minute": 90,
+      "home": 2,
+      "away": 1,
+      "source": "ESPN scoreboard"
+    },
     "B1": {
       "status": "finished",
       "minute": 90,
@@ -28,6 +48,55 @@
       "status": "finished",
       "minute": 90,
       "home": 4,
+      "away": 1,
+      "source": "ESPN scoreboard"
+    },
+    "B2": {
+      "status": "finished",
+      "minute": 90,
+      "home": 1,
+      "away": 1,
+      "source": "ESPN scoreboard"
+    },
+    "C1": {
+      "status": "finished",
+      "minute": 90,
+      "home": 1,
+      "away": 1,
+      "source": "ESPN scoreboard"
+    },
+    "C2": {
+      "status": "finished",
+      "minute": 90,
+      "home": 0,
+      "away": 1,
+      "source": "ESPN scoreboard"
+    },
+    "E1": {
+      "status": "finished",
+      "minute": 90,
+      "home": 7,
+      "away": 1,
+      "source": "ESPN scoreboard"
+    },
+    "E2": {
+      "status": "finished",
+      "minute": 90,
+      "home": 1,
+      "away": 0,
+      "source": "ESPN scoreboard"
+    },
+    "F1": {
+      "status": "finished",
+      "minute": 90,
+      "home": 2,
+      "away": 2,
+      "source": "ESPN scoreboard"
+    },
+    "F2": {
+      "status": "finished",
+      "minute": 90,
+      "home": 5,
       "away": 1,
       "source": "ESPN scoreboard"
     },
@@ -143,6 +212,27 @@
       "away": 0,
       "source": "ESPN scoreboard"
     },
+    "C3": {
+      "status": "finished",
+      "minute": 90,
+      "home": 3,
+      "away": 0,
+      "source": "ESPN scoreboard"
+    },
+    "D3": {
+      "status": "finished",
+      "minute": 90,
+      "home": 2,
+      "away": 0,
+      "source": "ESPN scoreboard"
+    },
+    "C4": {
+      "status": "finished",
+      "minute": 90,
+      "home": 0,
+      "away": 1,
+      "source": "ESPN scoreboard"
+    },
     "E3": {
       "status": "finished",
       "minute": 90,
@@ -162,6 +252,41 @@
       "minute": 90,
       "home": 0,
       "away": 0,
+      "source": "ESPN scoreboard"
+    },
+    "F4": {
+      "status": "finished",
+      "minute": 90,
+      "home": 0,
+      "away": 4,
+      "source": "ESPN scoreboard"
+    },
+    "G3": {
+      "status": "finished",
+      "minute": 90,
+      "home": 0,
+      "away": 0,
+      "source": "ESPN scoreboard"
+    },
+    "H3": {
+      "status": "finished",
+      "minute": 90,
+      "home": 4,
+      "away": 0,
+      "source": "ESPN scoreboard"
+    },
+    "G4": {
+      "status": "finished",
+      "minute": 90,
+      "home": 1,
+      "away": 3,
+      "source": "ESPN scoreboard"
+    },
+    "H4": {
+      "status": "finished",
+      "minute": 90,
+      "home": 2,
+      "away": 2,
       "source": "ESPN scoreboard"
     },
     "I3": {
@@ -190,6 +315,27 @@
       "minute": 90,
       "home": 1,
       "away": 2,
+      "source": "ESPN scoreboard"
+    },
+    "K3": {
+      "status": "finished",
+      "minute": 90,
+      "home": 5,
+      "away": 0,
+      "source": "ESPN scoreboard"
+    },
+    "K4": {
+      "status": "finished",
+      "minute": 90,
+      "home": 1,
+      "away": 0,
+      "source": "ESPN scoreboard"
+    },
+    "L3": {
+      "status": "finished",
+      "minute": 90,
+      "home": 0,
+      "away": 0,
       "source": "ESPN scoreboard"
     },
     "A5": {
@@ -232,6 +378,13 @@
       "minute": 90,
       "home": 4,
       "away": 2,
+      "source": "ESPN scoreboard"
+    },
+    "L4": {
+      "status": "finished",
+      "minute": 90,
+      "home": 0,
+      "away": 1,
       "source": "ESPN scoreboard"
     },
     "D6": {
